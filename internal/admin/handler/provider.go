@@ -30,4 +30,5 @@ var ProviderSet = wire.NewSet(
 	NewCountryCurrencyHandler,
 	NewCountryLanguageHandler,
 	NewCountryLanguageContentHandler,
+	NewUserLevelHandler,
 )

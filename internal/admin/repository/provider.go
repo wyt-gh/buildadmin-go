@@ -25,4 +25,5 @@ var ProviderSet = wire.NewSet(
 	NewCountryCurrencyRepository,
 	NewCountryLanguageRepository,
 	NewCountryLanguageContentRepository,
+	NewUserLevelRepository,
 )

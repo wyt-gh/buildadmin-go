@@ -1,0 +1,15 @@
+export default {
+    create_time: 'create_time',
+    discount: 'discount',
+    icon: 'icon',
+    id: 'id',
+    level: 'level',
+    name: 'name',
+    "quick Search Fields": 'name',
+    remark: 'remark',
+    status: 'status',
+    "status 0": 'status 0',
+    "status 1": 'status 1',
+    update_time: 'update_time',
+    weigh: 'weigh',
+}

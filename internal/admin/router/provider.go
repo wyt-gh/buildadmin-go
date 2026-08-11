@@ -32,6 +32,7 @@ var ProviderSet = wire.NewSet(
 	NewCountryCurrencyRegistrar,
 	NewCountryLanguageRegistrar,
 	NewCountryLanguageContentRegistrar,
+	NewUserLevelRegistrar,
 )
 
 // ProvideRegistrars 聚合全部 admin 模块 registrar，返回给 AdminRouter
@@ -60,6 +61,7 @@ func ProvideRegistrars(
 	countryCurrency *handler.CountryCurrencyHandler,
 	countryLanguage *handler.CountryLanguageHandler,
 	countryLanguageContent *handler.CountryLanguageContentHandler,
+	userLevel *handler.UserLevelHandler,
 ) []Registrar {
 	return []Registrar{
 		NewLogRegistrar(log),
@@ -82,5 +84,6 @@ func ProvideRegistrars(
 		NewCountryCurrencyRegistrar(countryCurrency),
 		NewCountryLanguageRegistrar(countryLanguage),
 		NewCountryLanguageContentRegistrar(countryLanguageContent),
+		NewUserLevelRegistrar(userLevel),
 	}
 }

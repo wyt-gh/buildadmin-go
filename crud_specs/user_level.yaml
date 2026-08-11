@@ -1,0 +1,94 @@
+name: user_level
+comment: 会员等级表
+type: create
+generateRelativePath: user_level
+menu:
+  title: 会员等级管理
+quickSearchField: [name]
+defaultSortField: weigh
+defaultSortType: desc
+dataScope:
+  mode: none
+indexes:
+  - name: uk_user_level_level
+    unique: true
+    columns: [level]
+columnFields:
+  - name
+  - level
+  - discount
+  - weigh
+  - status
+  - create_time
+  - update_time
+formFields:
+  - name
+  - level
+  - discount
+  - icon
+  - remark
+  - weigh
+  - status
+fields:
+  - name: id
+    type: bigint
+    unsigned: true
+    primaryKey: true
+    autoIncrement: true
+    null: false
+    designType: pk
+    comment: ID
+  - name: name
+    type: varchar
+    length: 50
+    null: false
+    defaultType: EMPTY STRING
+    designType: string
+    comment: 等级名称
+  - name: level
+    type: int
+    null: false
+    defaultType: NONE
+    designType: number
+    comment: 等级值
+  - name: discount
+    type: int
+    null: false
+    default: "100"
+    designType: number
+    comment: 优惠力度
+  - name: icon
+    type: varchar
+    length: 255
+    null: true
+    defaultType: NONE
+    designType: image
+    comment: 等级图标
+  - name: remark
+    type: text
+    null: true
+    defaultType: NONE
+    designType: textarea
+    comment: 备注
+  - name: weigh
+    type: int
+    null: false
+    default: "0"
+    designType: weigh
+    comment: 排序
+  - name: status
+    type: tinyint
+    null: false
+    default: "1"
+    designType: switch
+    comment: 状态:0=禁用,1=启用
+  - name: create_time
+    type: bigint
+    null: false
+    defaultType: NONE
+    comment: 创建时间
+  - name: update_time
+    type: bigint
+    null: false
+    defaultType: NONE
+    comment: 更新时间

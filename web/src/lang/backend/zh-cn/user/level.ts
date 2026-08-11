@@ -1,0 +1,15 @@
+export default {
+    create_time: '创建时间',
+    discount: '优惠力度',
+    icon: '等级图标',
+    id: 'ID',
+    level: '等级值',
+    name: '等级名称',
+    "quick Search Fields": '等级名称',
+    remark: '备注',
+    status: '状态',
+    "status 0": '禁用',
+    "status 1": '启用',
+    update_time: '更新时间',
+    weigh: '排序',
+}
